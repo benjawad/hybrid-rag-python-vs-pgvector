@@ -1,0 +1,6 @@
+# Downloaded data, embeddings and indexes are rebuilt by `hrag prepare` / `hrag build`.
+data/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.venv/

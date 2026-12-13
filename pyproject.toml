@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hybrid-rag-bench"
+version = "0.2.0"
+description = "Hybrid retrieval (BM25 + dense + reference matching, RRF) in pure Python vs PostgreSQL/pgvector, evaluated on a public regulatory QA benchmark."
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [{ name = "Benali Jawad" }]
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.26",
+    "rank-bm25>=0.2.2",
+    "snowballstemmer>=2.2",
+    "chromadb>=1.0",
+    "psycopg[binary]>=3.1",
+    "pgvector>=0.3",
+    "psutil>=5.9",
+    "rich>=13",
+    "wordllama>=0.4",
+]
+
+[project.optional-dependencies]
+# Transformer encoders (multilingual-e5, BGE-M3, ...) need the Hugging Face Hub.
+st = ["sentence-transformers>=3.0"]
+dev = ["pytest>=8", "ranx>=0.3"]
+
+[project.scripts]
+hrag = "hybrid_rag.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["pg: needs a PostgreSQL server with pgvector (set RAG_DSN)"]

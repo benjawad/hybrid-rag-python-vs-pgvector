@@ -1,0 +1,85 @@
+{
+  "dataset": "clapnq",
+  "encoder": "minilm-l6",
+  "selected_on": "tune",
+  "criterion": "recall@10 (ties: ndcg@10, then smaller rrf_k)",
+  "pg_lexical_variant": "or-rank-len",
+  "pg_lexical_variants_tune": {
+    "and-cd": {
+      "recall@10": 0.21,
+      "ndcg@10": 0.16359495988419986
+    },
+    "or-cd": {
+      "recall@10": 0.174,
+      "ndcg@10": 0.08275991274120535
+    },
+    "or-cd-len": {
+      "recall@10": 0.22,
+      "ndcg@10": 0.10795026471174357
+    },
+    "or-rank-len": {
+      "recall@10": 0.478,
+      "ndcg@10": 0.2662728376490263
+    },
+    "or-cd-len2": {
+      "recall@10": 0.082,
+      "ndcg@10": 0.03537641017165409
+    },
+    "or-rank-len2": {
+      "recall@10": 0.012,
+      "ndcg@10": 0.004423137301812066
+    }
+  },
+  "python": {
+    "params": {
+      "rrf_k": 10,
+      "pool": 100,
+      "weights": {
+        "lexical": 1.0,
+        "dense": 4.0,
+        "ref": 0.0
+      }
+    },
+    "tune": {
+      "recall@10": 0.778,
+      "ndcg@10": 0.5214079177280437
+    }
+  },
+  "postgres": {
+    "params": {
+      "rrf_k": 10,
+      "pool": 100,
+      "weights": {
+        "lexical": 1.0,
+        "dense": 4.0,
+        "ref": 0.0
+      }
+    },
+    "tune": {
+      "recall@10": 0.786,
+      "ndcg@10": 0.5205474417548146
+    }
+  },
+  "grid": {
+    "rrf_k": [
+      10,
+      30,
+      60,
+      100
+    ],
+    "pool": [
+      50,
+      100
+    ],
+    "w_dense": [
+      0.25,
+      0.5,
+      1.0,
+      2.0,
+      4.0
+    ],
+    "w_ref": [
+      0.0
+    ]
+  }
+}

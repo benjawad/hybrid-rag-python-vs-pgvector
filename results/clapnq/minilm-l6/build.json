@@ -1,0 +1,25 @@
+{
+  "dataset": "clapnq",
+  "encoder": "minilm-l6",
+  "passages": 178890,
+  "python": {
+    "chroma_ingest_s": 71.63827368999955,
+    "bm25_build_s": 17.344098409000253,
+    "chroma_ram_mb": 400.79296875,
+    "bm25_ram_mb": 315.0546875,
+    "passages": 178890,
+    "process_rss_delta_mb": 684.484375
+  },
+  "postgres": {
+    "copy_s": 32.091655274000004,
+    "index_fts_s": 6.963859465000496,
+    "index_ref_s": 0.054289822000100685,
+    "index_hnsw_s": 31.28191597499972,
+    "table_size_mb": 1083.390625,
+    "hnsw_size_mb": 348.96875,
+    "gin_size_mb": 47.484375,
+    "passages": 178890,
+    "server_version": "16.15 (Ubuntu 16.15-0ubuntu0.24.04.1)",
+    "pgvector": "0.6.0"
+  }
+}

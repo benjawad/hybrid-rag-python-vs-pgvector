@@ -1,0 +1,25 @@
+{
+  "dataset": "obliqa",
+  "encoder": "minilm-l6",
+  "passages": 13012,
+  "python": {
+    "chroma_ingest_s": 4.755021284999884,
+    "bm25_build_s": 1.0363766430000396,
+    "chroma_ram_mb": 94.46875,
+    "bm25_ram_mb": 7.53515625,
+    "passages": 13012,
+    "process_rss_delta_mb": 102.52734375
+  },
+  "postgres": {
+    "copy_s": 2.491515421000031,
+    "index_fts_s": 0.1129576220000672,
+    "index_ref_s": 0.01620489800006908,
+    "index_hnsw_s": 1.925437138999996,
+    "table_size_mb": 66.9609375,
+    "hnsw_size_mb": 24.7578125,
+    "gin_size_mb": 1.8125,
+    "passages": 13012,
+    "server_version": "16.15 (Ubuntu 16.15-0ubuntu0.24.04.1)",
+    "pgvector": "0.6.0"
+  }
+}

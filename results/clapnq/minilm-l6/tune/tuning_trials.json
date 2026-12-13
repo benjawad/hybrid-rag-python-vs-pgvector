@@ -1,0 +1,886 @@
+{
+ "python": [
+  {
+   "recall@10": 0.778,
+   "ndcg@10": 0.5214079177280437,
+   "rrf_k": 10,
+   "pool": 100,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 4.0,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.776,
+   "ndcg@10": 0.5209550478933584,
+   "rrf_k": 10,
+   "pool": 50,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 4.0,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.774,
+   "ndcg@10": 0.50833983931635,
+   "rrf_k": 30,
+   "pool": 100,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 4.0,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.774,
+   "ndcg@10": 0.5072394919147024,
+   "rrf_k": 30,
+   "pool": 50,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 4.0,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.762,
+   "ndcg@10": 0.5076055578447188,
+   "rrf_k": 10,
+   "pool": 100,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 2.0,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.762,
+   "ndcg@10": 0.5043701013517977,
+   "rrf_k": 10,
+   "pool": 50,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 2.0,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.762,
+   "ndcg@10": 0.49782258830082826,
+   "rrf_k": 60,
+   "pool": 100,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 4.0,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.762,
+   "ndcg@10": 0.46947085342660866,
+   "rrf_k": 10,
+   "pool": 100,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 1.0,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.758,
+   "ndcg@10": 0.49549741878600495,
+   "rrf_k": 60,
+   "pool": 50,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 4.0,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.758,
+   "ndcg@10": 0.48518698646534275,
+   "rrf_k": 30,
+   "pool": 100,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 2.0,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.756,
+   "ndcg@10": 0.46757331878526254,
+   "rrf_k": 10,
+   "pool": 50,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 1.0,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.754,
+   "ndcg@10": 0.4880591578534934,
+   "rrf_k": 100,
+   "pool": 100,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 4.0,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.748,
+   "ndcg@10": 0.47489989345865596,
+   "rrf_k": 60,
+   "pool": 100,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 2.0,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.744,
+   "ndcg@10": 0.48398210528516805,
+   "rrf_k": 100,
+   "pool": 50,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 4.0,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.742,
+   "ndcg@10": 0.48052843349589874,
+   "rrf_k": 30,
+   "pool": 50,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 2.0,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.736,
+   "ndcg@10": 0.46772861627228607,
+   "rrf_k": 100,
+   "pool": 100,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 2.0,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.73,
+   "ndcg@10": 0.46965535650892315,
+   "rrf_k": 60,
+   "pool": 50,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 2.0,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.73,
+   "ndcg@10": 0.4525732023982474,
+   "rrf_k": 30,
+   "pool": 100,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 1.0,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.722,
+   "ndcg@10": 0.46401221985870406,
+   "rrf_k": 100,
+   "pool": 50,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 2.0,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.722,
+   "ndcg@10": 0.4501656876949853,
+   "rrf_k": 30,
+   "pool": 50,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 1.0,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.706,
+   "ndcg@10": 0.44277200424595486,
+   "rrf_k": 60,
+   "pool": 50,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 1.0,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.706,
+   "ndcg@10": 0.44244478901071166,
+   "rrf_k": 100,
+   "pool": 50,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 1.0,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.7,
+   "ndcg@10": 0.4403707633788463,
+   "rrf_k": 60,
+   "pool": 100,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 1.0,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.696,
+   "ndcg@10": 0.4387936804533978,
+   "rrf_k": 100,
+   "pool": 100,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 1.0,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.672,
+   "ndcg@10": 0.4096157774978955,
+   "rrf_k": 10,
+   "pool": 50,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 0.5,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.672,
+   "ndcg@10": 0.4085844027470733,
+   "rrf_k": 10,
+   "pool": 100,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 0.5,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.664,
+   "ndcg@10": 0.4106815169088178,
+   "rrf_k": 30,
+   "pool": 50,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 0.5,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.66,
+   "ndcg@10": 0.40926829273701165,
+   "rrf_k": 30,
+   "pool": 100,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 0.5,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.66,
+   "ndcg@10": 0.4092309448728244,
+   "rrf_k": 60,
+   "pool": 50,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 0.5,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.658,
+   "ndcg@10": 0.40825145971835347,
+   "rrf_k": 100,
+   "pool": 50,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 0.5,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.654,
+   "ndcg@10": 0.4075940374807544,
+   "rrf_k": 60,
+   "pool": 100,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 0.5,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.654,
+   "ndcg@10": 0.40707813722524144,
+   "rrf_k": 100,
+   "pool": 100,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 0.5,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.644,
+   "ndcg@10": 0.3944154437181502,
+   "rrf_k": 100,
+   "pool": 50,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 0.25,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.636,
+   "ndcg@10": 0.3913118919969166,
+   "rrf_k": 100,
+   "pool": 100,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 0.25,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.634,
+   "ndcg@10": 0.3909411448805172,
+   "rrf_k": 60,
+   "pool": 50,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 0.25,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.63,
+   "ndcg@10": 0.3887170561904582,
+   "rrf_k": 60,
+   "pool": 100,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 0.25,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.618,
+   "ndcg@10": 0.3828774987491148,
+   "rrf_k": 30,
+   "pool": 50,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 0.25,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.616,
+   "ndcg@10": 0.38163068528106614,
+   "rrf_k": 30,
+   "pool": 100,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 0.25,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.614,
+   "ndcg@10": 0.37033548839048025,
+   "rrf_k": 10,
+   "pool": 50,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 0.25,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.612,
+   "ndcg@10": 0.3691451027095278,
+   "rrf_k": 10,
+   "pool": 100,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 0.25,
+    "ref": 0.0
+   }
+  }
+ ],
+ "postgres": [
+  {
+   "recall@10": 0.786,
+   "ndcg@10": 0.5205474417548146,
+   "rrf_k": 10,
+   "pool": 100,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 4.0,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.786,
+   "ndcg@10": 0.5176093631378512,
+   "rrf_k": 10,
+   "pool": 50,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 4.0,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.786,
+   "ndcg@10": 0.5018828215573751,
+   "rrf_k": 30,
+   "pool": 50,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 4.0,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.786,
+   "ndcg@10": 0.4887479464561693,
+   "rrf_k": 60,
+   "pool": 100,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 4.0,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.782,
+   "ndcg@10": 0.5011662496185019,
+   "rrf_k": 30,
+   "pool": 100,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 4.0,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.776,
+   "ndcg@10": 0.4976834500037138,
+   "rrf_k": 10,
+   "pool": 100,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 2.0,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.776,
+   "ndcg@10": 0.4961158404555728,
+   "rrf_k": 10,
+   "pool": 50,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 2.0,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.774,
+   "ndcg@10": 0.4858888679061204,
+   "rrf_k": 60,
+   "pool": 50,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 4.0,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.772,
+   "ndcg@10": 0.48043630228824685,
+   "rrf_k": 100,
+   "pool": 100,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 4.0,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.772,
+   "ndcg@10": 0.47921147629502864,
+   "rrf_k": 30,
+   "pool": 100,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 2.0,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.762,
+   "ndcg@10": 0.4762869059413977,
+   "rrf_k": 30,
+   "pool": 50,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 2.0,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.76,
+   "ndcg@10": 0.4779199539828312,
+   "rrf_k": 100,
+   "pool": 50,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 4.0,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.752,
+   "ndcg@10": 0.4481110682968032,
+   "rrf_k": 10,
+   "pool": 100,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 1.0,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.744,
+   "ndcg@10": 0.463228023599397,
+   "rrf_k": 60,
+   "pool": 50,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 2.0,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.744,
+   "ndcg@10": 0.4615925598920694,
+   "rrf_k": 60,
+   "pool": 100,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 2.0,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.742,
+   "ndcg@10": 0.44523266656946503,
+   "rrf_k": 10,
+   "pool": 50,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 1.0,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.732,
+   "ndcg@10": 0.4557135971013128,
+   "rrf_k": 100,
+   "pool": 50,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 2.0,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.73,
+   "ndcg@10": 0.4323496271149541,
+   "rrf_k": 30,
+   "pool": 50,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 1.0,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.728,
+   "ndcg@10": 0.450637088732305,
+   "rrf_k": 100,
+   "pool": 100,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 2.0,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.726,
+   "ndcg@10": 0.4292498079705924,
+   "rrf_k": 30,
+   "pool": 100,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 1.0,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.726,
+   "ndcg@10": 0.42702091677429493,
+   "rrf_k": 60,
+   "pool": 50,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 1.0,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.722,
+   "ndcg@10": 0.4257776519265605,
+   "rrf_k": 100,
+   "pool": 50,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 1.0,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.704,
+   "ndcg@10": 0.4167977701899495,
+   "rrf_k": 60,
+   "pool": 100,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 1.0,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.696,
+   "ndcg@10": 0.41340464688163725,
+   "rrf_k": 100,
+   "pool": 100,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 1.0,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.626,
+   "ndcg@10": 0.37299277543289044,
+   "rrf_k": 100,
+   "pool": 100,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 0.5,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.624,
+   "ndcg@10": 0.3711036801908932,
+   "rrf_k": 60,
+   "pool": 100,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 0.5,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.62,
+   "ndcg@10": 0.36982021050478,
+   "rrf_k": 60,
+   "pool": 50,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 0.5,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.618,
+   "ndcg@10": 0.37011735351252906,
+   "rrf_k": 100,
+   "pool": 50,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 0.5,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.614,
+   "ndcg@10": 0.356778646085462,
+   "rrf_k": 10,
+   "pool": 100,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 0.5,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.612,
+   "ndcg@10": 0.3661036937863847,
+   "rrf_k": 30,
+   "pool": 50,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 0.5,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.61,
+   "ndcg@10": 0.3647882060596982,
+   "rrf_k": 30,
+   "pool": 100,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 0.5,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.606,
+   "ndcg@10": 0.35527217550155127,
+   "rrf_k": 10,
+   "pool": 50,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 0.5,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.58,
+   "ndcg@10": 0.34266219950067994,
+   "rrf_k": 100,
+   "pool": 50,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 0.25,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.566,
+   "ndcg@10": 0.3371653300044395,
+   "rrf_k": 100,
+   "pool": 100,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 0.25,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.562,
+   "ndcg@10": 0.33505533265556925,
+   "rrf_k": 60,
+   "pool": 50,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 0.25,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.556,
+   "ndcg@10": 0.3323875948074435,
+   "rrf_k": 60,
+   "pool": 100,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 0.25,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.54,
+   "ndcg@10": 0.32411665691069413,
+   "rrf_k": 30,
+   "pool": 50,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 0.25,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.536,
+   "ndcg@10": 0.3222536219857651,
+   "rrf_k": 30,
+   "pool": 100,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 0.25,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.536,
+   "ndcg@10": 0.3089357030353779,
+   "rrf_k": 10,
+   "pool": 50,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 0.25,
+    "ref": 0.0
+   }
+  },
+  {
+   "recall@10": 0.534,
+   "ndcg@10": 0.30757182306983016,
+   "rrf_k": 10,
+   "pool": 100,
+   "weights": {
+    "lexical": 1.0,
+    "dense": 0.25,
+    "ref": 0.0
+   }
+  }
+ ]
+}
